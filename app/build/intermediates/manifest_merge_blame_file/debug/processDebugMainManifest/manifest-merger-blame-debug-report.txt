@@ -1,0 +1,175 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    xmlns:dist="http://schemas.android.com/apk/distribution"
+4    package="com.google.mediapipe.examples.gesturerecognizer"
+5    android:versionCode="1"
+6    android:versionName="1.0" >
+7
+8    <uses-sdk
+9        android:minSdkVersion="24"
+10        android:targetSdkVersion="34" />
+11    <!-- Enable instant app support -->
+12    <dist:module dist:instant="true" /> <!-- Declare features -->
+12-->/home/anand/AndroidStudioProjects/android/app/src/main/AndroidManifest.xml:6:5-40
+12-->/home/anand/AndroidStudioProjects/android/app/src/main/AndroidManifest.xml:6:18-37
+13    <uses-feature android:name="android.hardware.camera" /> <!-- Declare permissions -->
+13-->/home/anand/AndroidStudioProjects/android/app/src/main/AndroidManifest.xml:7:5-60
+13-->/home/anand/AndroidStudioProjects/android/app/src/main/AndroidManifest.xml:7:19-57
+14    <uses-permission android:name="android.permission.CAMERA" />
+14-->/home/anand/AndroidStudioProjects/android/app/src/main/AndroidManifest.xml:8:5-65
+14-->/home/anand/AndroidStudioProjects/android/app/src/main/AndroidManifest.xml:8:22-62
+15
+16    <!-- Although the *SdkVersion is captured in gradle build files, this is required for non gradle builds -->
+17    <!-- <uses-sdk android:minSdkVersion="14"/> -->
+18    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+18-->[com.google.android.datatransport:transport-backend-cct:3.1.0] /home/anand/.gradle/caches/8.14.3/transforms/6ae8d0838fa4123028a8fc0a40be1d3e/transformed/transport-backend-cct-3.1.0/AndroidManifest.xml:25:5-79
+18-->[com.google.android.datatransport:transport-backend-cct:3.1.0] /home/anand/.gradle/caches/8.14.3/transforms/6ae8d0838fa4123028a8fc0a40be1d3e/transformed/transport-backend-cct-3.1.0/AndroidManifest.xml:25:22-76
+19    <uses-permission android:name="android.permission.INTERNET" />
+19-->[com.google.android.datatransport:transport-backend-cct:3.1.0] /home/anand/.gradle/caches/8.14.3/transforms/6ae8d0838fa4123028a8fc0a40be1d3e/transformed/transport-backend-cct-3.1.0/AndroidManifest.xml:26:5-67
+19-->[com.google.android.datatransport:transport-backend-cct:3.1.0] /home/anand/.gradle/caches/8.14.3/transforms/6ae8d0838fa4123028a8fc0a40be1d3e/transformed/transport-backend-cct-3.1.0/AndroidManifest.xml:26:22-64
+20
+21    <application
+21-->/home/anand/AndroidStudioProjects/android/app/src/main/AndroidManifest.xml:10:5-42:19
+22        android:allowBackup="true"
+22-->/home/anand/AndroidStudioProjects/android/app/src/main/AndroidManifest.xml:11:9-35
+23        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+23-->[androidx.core:core:1.8.0] /home/anand/.gradle/caches/8.14.3/transforms/40822566e2d3300a2b0e944811bb1661/transformed/core-1.8.0/AndroidManifest.xml:24:18-86
+24        android:debuggable="true"
+25        android:extractNativeLibs="false"
+26        android:icon="@mipmap/ic_launcher"
+26-->/home/anand/AndroidStudioProjects/android/app/src/main/AndroidManifest.xml:12:9-43
+27        android:label="@string/app_name"
+27-->/home/anand/AndroidStudioProjects/android/app/src/main/AndroidManifest.xml:13:9-41
+28        android:roundIcon="@mipmap/ic_launcher_round"
+28-->/home/anand/AndroidStudioProjects/android/app/src/main/AndroidManifest.xml:14:9-54
+29        android:supportsRtl="true"
+29-->/home/anand/AndroidStudioProjects/android/app/src/main/AndroidManifest.xml:15:9-35
+30        android:taskAffinity=""
+30-->/home/anand/AndroidStudioProjects/android/app/src/main/AndroidManifest.xml:16:9-32
+31        android:testOnly="true"
+32        android:theme="@style/Theme.GestureRecognizer" >
+32-->/home/anand/AndroidStudioProjects/android/app/src/main/AndroidManifest.xml:17:9-55
+33        <activity
+33-->/home/anand/AndroidStudioProjects/android/app/src/main/AndroidManifest.xml:19:9-27:20
+34            android:name="com.google.mediapipe.examples.gesturerecognizer.HomeActivity"
+34-->/home/anand/AndroidStudioProjects/android/app/src/main/AndroidManifest.xml:20:13-41
+35            android:exported="true" >
+35-->/home/anand/AndroidStudioProjects/android/app/src/main/AndroidManifest.xml:21:13-36
+36            <intent-filter>
+36-->/home/anand/AndroidStudioProjects/android/app/src/main/AndroidManifest.xml:22:13-26:29
+37                <action android:name="android.intent.action.MAIN" />
+37-->/home/anand/AndroidStudioProjects/android/app/src/main/AndroidManifest.xml:23:17-69
+37-->/home/anand/AndroidStudioProjects/android/app/src/main/AndroidManifest.xml:23:25-66
+38
+39                <category android:name="android.intent.category.LAUNCHER" />
+39-->/home/anand/AndroidStudioProjects/android/app/src/main/AndroidManifest.xml:25:17-77
+39-->/home/anand/AndroidStudioProjects/android/app/src/main/AndroidManifest.xml:25:27-74
+40            </intent-filter>
+41        </activity>
+42        <activity
+42-->/home/anand/AndroidStudioProjects/android/app/src/main/AndroidManifest.xml:28:9-41:20
+43            android:name="com.google.mediapipe.examples.gesturerecognizer.MainActivity"
+43-->/home/anand/AndroidStudioProjects/android/app/src/main/AndroidManifest.xml:29:13-41
+44            android:exported="true" >
+44-->/home/anand/AndroidStudioProjects/android/app/src/main/AndroidManifest.xml:30:13-36
+45
+46            <!-- <intent-filter> -->
+47            <!-- <action android:name="android.intent.action.MAIN" /> -->
+48
+49
+50            <!-- <category android:name="android.intent.category.LAUNCHER" /> -->
+51            <!-- </intent-filter> -->
+52
+53
+54            <!-- Declare notch support -->
+55            <meta-data
+55-->/home/anand/AndroidStudioProjects/android/app/src/main/AndroidManifest.xml:38:13-40:40
+56                android:name="android.notch_support"
+56-->/home/anand/AndroidStudioProjects/android/app/src/main/AndroidManifest.xml:39:17-53
+57                android:value="true" />
+57-->/home/anand/AndroidStudioProjects/android/app/src/main/AndroidManifest.xml:40:17-37
+58        </activity>
+59
+60        <service
+60-->[androidx.camera:camera-camera2:1.4.2] /home/anand/.gradle/caches/8.14.3/transforms/5b2292d4fdace598dae8fc0be1aa91a0/transformed/camera-camera2-1.4.2/AndroidManifest.xml:24:9-33:19
+61            android:name="androidx.camera.core.impl.MetadataHolderService"
+61-->[androidx.camera:camera-camera2:1.4.2] /home/anand/.gradle/caches/8.14.3/transforms/5b2292d4fdace598dae8fc0be1aa91a0/transformed/camera-camera2-1.4.2/AndroidManifest.xml:25:13-75
+62            android:enabled="false"
+62-->[androidx.camera:camera-camera2:1.4.2] /home/anand/.gradle/caches/8.14.3/transforms/5b2292d4fdace598dae8fc0be1aa91a0/transformed/camera-camera2-1.4.2/AndroidManifest.xml:26:13-36
+63            android:exported="false" >
+63-->[androidx.camera:camera-camera2:1.4.2] /home/anand/.gradle/caches/8.14.3/transforms/5b2292d4fdace598dae8fc0be1aa91a0/transformed/camera-camera2-1.4.2/AndroidManifest.xml:27:13-37
+64            <meta-data
+64-->[androidx.camera:camera-camera2:1.4.2] /home/anand/.gradle/caches/8.14.3/transforms/5b2292d4fdace598dae8fc0be1aa91a0/transformed/camera-camera2-1.4.2/AndroidManifest.xml:30:13-32:89
+65                android:name="androidx.camera.core.impl.MetadataHolderService.DEFAULT_CONFIG_PROVIDER"
+65-->[androidx.camera:camera-camera2:1.4.2] /home/anand/.gradle/caches/8.14.3/transforms/5b2292d4fdace598dae8fc0be1aa91a0/transformed/camera-camera2-1.4.2/AndroidManifest.xml:31:17-103
+66                android:value="androidx.camera.camera2.Camera2Config$DefaultProvider" />
+66-->[androidx.camera:camera-camera2:1.4.2] /home/anand/.gradle/caches/8.14.3/transforms/5b2292d4fdace598dae8fc0be1aa91a0/transformed/camera-camera2-1.4.2/AndroidManifest.xml:32:17-86
+67        </service>
+68
+69        <uses-library
+69-->[androidx.window:window:1.1.0-alpha03] /home/anand/.gradle/caches/8.14.3/transforms/5e683b2083dfeb6029e6bb86d1c8451b/transformed/window-1.1.0-alpha03/AndroidManifest.xml:23:9-25:40
+70            android:name="androidx.window.extensions"
+70-->[androidx.window:window:1.1.0-alpha03] /home/anand/.gradle/caches/8.14.3/transforms/5e683b2083dfeb6029e6bb86d1c8451b/transformed/window-1.1.0-alpha03/AndroidManifest.xml:24:13-54
+71            android:required="false" />
+71-->[androidx.window:window:1.1.0-alpha03] /home/anand/.gradle/caches/8.14.3/transforms/5e683b2083dfeb6029e6bb86d1c8451b/transformed/window-1.1.0-alpha03/AndroidManifest.xml:25:13-37
+72        <uses-library
+72-->[androidx.window:window:1.1.0-alpha03] /home/anand/.gradle/caches/8.14.3/transforms/5e683b2083dfeb6029e6bb86d1c8451b/transformed/window-1.1.0-alpha03/AndroidManifest.xml:26:9-28:40
+73            android:name="androidx.window.sidecar"
+73-->[androidx.window:window:1.1.0-alpha03] /home/anand/.gradle/caches/8.14.3/transforms/5e683b2083dfeb6029e6bb86d1c8451b/transformed/window-1.1.0-alpha03/AndroidManifest.xml:27:13-51
+74            android:required="false" />
+74-->[androidx.window:window:1.1.0-alpha03] /home/anand/.gradle/caches/8.14.3/transforms/5e683b2083dfeb6029e6bb86d1c8451b/transformed/window-1.1.0-alpha03/AndroidManifest.xml:28:13-37
+75
+76        <provider
+76-->[androidx.emoji2:emoji2:1.2.0] /home/anand/.gradle/caches/8.14.3/transforms/d79574d7579dd94f50ff327405724470/transformed/emoji2-1.2.0/AndroidManifest.xml:24:9-32:20
+77            android:name="androidx.startup.InitializationProvider"
+77-->[androidx.emoji2:emoji2:1.2.0] /home/anand/.gradle/caches/8.14.3/transforms/d79574d7579dd94f50ff327405724470/transformed/emoji2-1.2.0/AndroidManifest.xml:25:13-67
+78            android:authorities="com.google.mediapipe.examples.gesturerecognizer.androidx-startup"
+78-->[androidx.emoji2:emoji2:1.2.0] /home/anand/.gradle/caches/8.14.3/transforms/d79574d7579dd94f50ff327405724470/transformed/emoji2-1.2.0/AndroidManifest.xml:26:13-68
+79            android:exported="false" >
+79-->[androidx.emoji2:emoji2:1.2.0] /home/anand/.gradle/caches/8.14.3/transforms/d79574d7579dd94f50ff327405724470/transformed/emoji2-1.2.0/AndroidManifest.xml:27:13-37
+80            <meta-data
+80-->[androidx.emoji2:emoji2:1.2.0] /home/anand/.gradle/caches/8.14.3/transforms/d79574d7579dd94f50ff327405724470/transformed/emoji2-1.2.0/AndroidManifest.xml:29:13-31:52
+81                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+81-->[androidx.emoji2:emoji2:1.2.0] /home/anand/.gradle/caches/8.14.3/transforms/d79574d7579dd94f50ff327405724470/transformed/emoji2-1.2.0/AndroidManifest.xml:30:17-75
+82                android:value="androidx.startup" />
+82-->[androidx.emoji2:emoji2:1.2.0] /home/anand/.gradle/caches/8.14.3/transforms/d79574d7579dd94f50ff327405724470/transformed/emoji2-1.2.0/AndroidManifest.xml:31:17-49
+83            <meta-data
+83-->[androidx.lifecycle:lifecycle-process:2.4.1] /home/anand/.gradle/caches/8.14.3/transforms/e1cbe77b007e888a213211b74e14b487/transformed/lifecycle-process-2.4.1/AndroidManifest.xml:31:13-33:52
+84                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+84-->[androidx.lifecycle:lifecycle-process:2.4.1] /home/anand/.gradle/caches/8.14.3/transforms/e1cbe77b007e888a213211b74e14b487/transformed/lifecycle-process-2.4.1/AndroidManifest.xml:32:17-78
+85                android:value="androidx.startup" />
+85-->[androidx.lifecycle:lifecycle-process:2.4.1] /home/anand/.gradle/caches/8.14.3/transforms/e1cbe77b007e888a213211b74e14b487/transformed/lifecycle-process-2.4.1/AndroidManifest.xml:33:17-49
+86        </provider>
+87
+88        <service
+88-->[com.google.android.datatransport:transport-backend-cct:3.1.0] /home/anand/.gradle/caches/8.14.3/transforms/6ae8d0838fa4123028a8fc0a40be1d3e/transformed/transport-backend-cct-3.1.0/AndroidManifest.xml:29:9-35:19
+89            android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery"
+89-->[com.google.android.datatransport:transport-backend-cct:3.1.0] /home/anand/.gradle/caches/8.14.3/transforms/6ae8d0838fa4123028a8fc0a40be1d3e/transformed/transport-backend-cct-3.1.0/AndroidManifest.xml:30:13-103
+90            android:exported="false" >
+90-->[com.google.android.datatransport:transport-backend-cct:3.1.0] /home/anand/.gradle/caches/8.14.3/transforms/6ae8d0838fa4123028a8fc0a40be1d3e/transformed/transport-backend-cct-3.1.0/AndroidManifest.xml:31:13-37
+91            <meta-data
+91-->[com.google.android.datatransport:transport-backend-cct:3.1.0] /home/anand/.gradle/caches/8.14.3/transforms/6ae8d0838fa4123028a8fc0a40be1d3e/transformed/transport-backend-cct-3.1.0/AndroidManifest.xml:32:13-34:39
+92                android:name="backend:com.google.android.datatransport.cct.CctBackendFactory"
+92-->[com.google.android.datatransport:transport-backend-cct:3.1.0] /home/anand/.gradle/caches/8.14.3/transforms/6ae8d0838fa4123028a8fc0a40be1d3e/transformed/transport-backend-cct-3.1.0/AndroidManifest.xml:33:17-94
+93                android:value="cct" />
+93-->[com.google.android.datatransport:transport-backend-cct:3.1.0] /home/anand/.gradle/caches/8.14.3/transforms/6ae8d0838fa4123028a8fc0a40be1d3e/transformed/transport-backend-cct-3.1.0/AndroidManifest.xml:34:17-36
+94        </service>
+95        <service
+95-->[com.google.android.datatransport:transport-runtime:3.1.0] /home/anand/.gradle/caches/8.14.3/transforms/ba0367b8267d63e94209528766f9c21a/transformed/transport-runtime-3.1.0/AndroidManifest.xml:26:9-30:19
+96            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService"
+96-->[com.google.android.datatransport:transport-runtime:3.1.0] /home/anand/.gradle/caches/8.14.3/transforms/ba0367b8267d63e94209528766f9c21a/transformed/transport-runtime-3.1.0/AndroidManifest.xml:27:13-117
+97            android:exported="false"
+97-->[com.google.android.datatransport:transport-runtime:3.1.0] /home/anand/.gradle/caches/8.14.3/transforms/ba0367b8267d63e94209528766f9c21a/transformed/transport-runtime-3.1.0/AndroidManifest.xml:28:13-37
+98            android:permission="android.permission.BIND_JOB_SERVICE" >
+98-->[com.google.android.datatransport:transport-runtime:3.1.0] /home/anand/.gradle/caches/8.14.3/transforms/ba0367b8267d63e94209528766f9c21a/transformed/transport-runtime-3.1.0/AndroidManifest.xml:29:13-69
+99        </service>
+100
+101        <receiver
+101-->[com.google.android.datatransport:transport-runtime:3.1.0] /home/anand/.gradle/caches/8.14.3/transforms/ba0367b8267d63e94209528766f9c21a/transformed/transport-runtime-3.1.0/AndroidManifest.xml:32:9-34:40
+102            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"
+102-->[com.google.android.datatransport:transport-runtime:3.1.0] /home/anand/.gradle/caches/8.14.3/transforms/ba0367b8267d63e94209528766f9c21a/transformed/transport-runtime-3.1.0/AndroidManifest.xml:33:13-132
+103            android:exported="false" />
+103-->[com.google.android.datatransport:transport-runtime:3.1.0] /home/anand/.gradle/caches/8.14.3/transforms/ba0367b8267d63e94209528766f9c21a/transformed/transport-runtime-3.1.0/AndroidManifest.xml:34:13-37
+104    </application>
+105
+106</manifest>
